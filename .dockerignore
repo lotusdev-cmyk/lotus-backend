@@ -1,0 +1,53 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info
+dist
+build
+
+# Virtual environments
+env
+venv
+ENV
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Django
+db.sqlite3
+*.log
+local_settings.py
+
+# Media and static files
+media
+staticfiles
+
+# Test files
+.coverage
+htmlcov
+.pytest_cache
+
+# Documentation
+*.md
+docs
+
+# Docker
+docker-compose.yml
+Dockerfile
+.docker
